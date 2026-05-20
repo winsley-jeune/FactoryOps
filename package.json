@@ -1,0 +1,45 @@
+{
+  "name": "factoryops",
+  "version": "1.0.0",
+  "description": "FactoryOps is an industrial operations platform designed to help manufacturers monitor equipment in real time, manage maintenance workflows, track inventory, analyze production data, and leverage AI-powered insights to improve efficiency, reliability, and process flow.",
+  "main": "server",
+  "scripts": {
+    "dev": "tsx watch server.ts | pino-pretty"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/winsley-jeune/FactoryOps.git"
+  },
+  "keywords": [
+    "Machine Performance Tracking",
+    "Predictive Maintenance",
+    "Production Workflow Optimization",
+    "Equipment Monitoring",
+    "Factory Automation",
+    "Industrial Telemetry",
+    "Machine Health Monitoring",
+    "Maintenance Ticketing",
+    "Operational Analytics",
+    "Downtime Reduction",
+    "Asset Tracking",
+    "Production Efficiency",
+    "Industrial Workflow Management",
+    "Plant Operations",
+    "Maintenance Operations"
+  ],
+  "author": "jeune winsley",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/winsley-jeune/FactoryOps/issues"
+  },
+  "homepage": "https://github.com/winsley-jeune/FactoryOps#readme",
+  "dependencies": {
+    "fastify": "^5.8.5",
+    "pino-pretty": "^13.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
